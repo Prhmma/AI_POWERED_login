@@ -1,0 +1,20 @@
+[project]
+name = "bad-llm-login-backend"
+version = "0.1.0"
+description = "Demo of bad LLM login practices (for jokes only)"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi",
+    "openai",
+    "python-dotenv>=1.1.1",
+    "uvicorn",
+]
+
+[tool.uv]
+# uv-specific settings can go here[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
